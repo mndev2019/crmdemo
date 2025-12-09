@@ -38,7 +38,7 @@ import ViewCase from './Pages/Support/Cases/ViewCase'
 import CreateCase from './Pages/Support/Cases/CreateCase'
 import Login from './Pages/Login'
 import Signup from './Pages/Signup'
-import ForgotPassword from './Pages/Forgotpassword'
+import ForgotPassword from './Pages/ForgotPassword.jsx'
 
 function App() {
   const ThemeRoutes = createBrowserRouter(
